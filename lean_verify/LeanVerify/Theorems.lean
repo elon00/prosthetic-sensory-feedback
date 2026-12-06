@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms prosthetic_sensory_feedback_reentrancy_blocked
+#print axioms prosthetic_sensory_feedback_underpaid_rejected
+#print axioms prosthetic_sensory_feedback_zero_owner_rejected
+#print axioms prosthetic_sensory_feedback_mint_preserves_cap
+#print axioms prosthetic_sensory_feedback_mint_conserves_supply_diff
+end LeanVerify
